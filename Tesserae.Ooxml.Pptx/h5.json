@@ -1,0 +1,70 @@
+{
+    "outputFormatting": "Both",
+    "resources": [
+        {
+            "name": "Tesserae.Ooxml.Pptx.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Pptx.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Pptx.meta.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Pptx.meta.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Pptx.min.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Pptx.min.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Pptx.meta.min.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Pptx.meta.min.js"
+            ]
+        },
+        {
+            "name": "ooxml-pptx.js",
+            "files": [
+                "assets/js/ooxml-pptx.js"
+            ],
+            "output": "assets/js"
+        },
+        {
+            "name": "ooxml-pptx.min.js",
+            "files": [
+                "assets/js/ooxml-pptx.min.js"
+            ],
+            "output": "assets/js"
+        },
+        {
+            "name": "ooxml-pptx-wasm",
+            "files": [
+                "assets/wasm/pptx_parser_bg.wasm"
+            ],
+            "output": "assets/wasm"
+        }
+    ],
+    "cleanOutputFolderBeforeBuildPattern": "*.*",
+    "loader": {
+        "type": "Global"
+    },
+    "generateTypeScript": false,
+    "generateDocumentation": "None",
+    "rules": {
+        "anonymousType": "Plain",
+        "arrayIndex": "Managed",
+        "autoProperty": "Plain",
+        "boxing": "Managed",
+        "externalCast": "Plain",
+        "inlineComment": "Plain",
+        "integer": "Managed",
+        "lambda": "Plain",
+        "useShortForms": true
+    },
+    "sourceMap": {
+        "enabled": false
+    }
+}

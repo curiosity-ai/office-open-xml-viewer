@@ -1,0 +1,70 @@
+{
+    "outputFormatting": "Both",
+    "resources": [
+        {
+            "name": "Tesserae.Ooxml.Xlsx.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Xlsx.meta.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.meta.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Xlsx.min.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.min.js"
+            ]
+        },
+        {
+            "name": "Tesserae.Ooxml.Xlsx.meta.min.js",
+            "files": [
+                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.meta.min.js"
+            ]
+        },
+        {
+            "name": "ooxml-xlsx.js",
+            "files": [
+                "assets/js/ooxml-xlsx.js"
+            ],
+            "output": "assets/js"
+        },
+        {
+            "name": "ooxml-xlsx.min.js",
+            "files": [
+                "assets/js/ooxml-xlsx.min.js"
+            ],
+            "output": "assets/js"
+        },
+        {
+            "name": "ooxml-xlsx-wasm",
+            "files": [
+                "assets/wasm/xlsx_parser_bg.wasm"
+            ],
+            "output": "assets/wasm"
+        }
+    ],
+    "cleanOutputFolderBeforeBuildPattern": "*.*",
+    "loader": {
+        "type": "Global"
+    },
+    "generateTypeScript": false,
+    "generateDocumentation": "None",
+    "rules": {
+        "anonymousType": "Plain",
+        "arrayIndex": "Managed",
+        "autoProperty": "Plain",
+        "boxing": "Managed",
+        "externalCast": "Plain",
+        "inlineComment": "Plain",
+        "integer": "Managed",
+        "lambda": "Plain",
+        "useShortForms": true
+    },
+    "sourceMap": {
+        "enabled": false
+    }
+}

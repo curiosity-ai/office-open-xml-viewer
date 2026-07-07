@@ -1,0 +1,50 @@
+<Project Sdk="h5.target/26.3.64912">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <DefineConstants>H5</DefineConstants>
+    <AssemblyName>Tesserae.Ooxml.Pptx</AssemblyName>
+    <RootNamespace>Tesserae.Ooxml.Pptx</RootNamespace>
+    <LangVersion>7.2</LangVersion>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <DebugType>None</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <SkipResourcesExtraction>true</SkipResourcesExtraction>
+    <MinifyLocalVariables>true</MinifyLocalVariables>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="h5" Version="26.2.64514" />
+    <PackageReference Include="h5.core" Version="26.4.580" />
+    <PackageReference Include="Tesserae" Version="2026.6.67480" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <Copyright>(c) Copyright 2026 Curiosity GmbH - all right reserved</Copyright>
+    <Company>Curiosity GmbH</Company>
+    <Authors>Curiosity GmbH</Authors>
+    <PackageProjectUrl>https://github.com/curiosity-ai/office-open-xml-viewer</PackageProjectUrl>
+    <PackageId>Tesserae.Ooxml.Pptx</PackageId>
+    <Description>Tesserae.Ooxml.Pptx is a Tesserae (H5 C# to JavaScript) wrapper around the @silurus/ooxml PPTX viewer — a pure-JavaScript (no React/Vue) PowerPoint-presentation viewer that renders slides to an HTML Canvas via a Rust/WebAssembly parser. Includes a visual viewer component and a headless presentation API.</Description>
+    <PackageTags>h5, HTML, UI, components, pptx, powerpoint, slides, viewer, canvas, wasm, tesserae</PackageTags>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <!--
+    Re-bundle the @silurus/ooxml PPTX viewer into the browser-global JS + wasm files that
+    h5.json embeds as resources. This runs before the H5 build so the embedded assets match
+    the current viewer sources. It is no-op-safe: if node/npm (or the repo `dist/` produced by
+    `pnpm build:wasm && pnpm build`) is unavailable, the previously generated (and committed)
+    files under assets/ are used instead. See README.md for the full build chain.
+  -->
+  <Target Name="BundleOoxmlPptxJs" BeforeTargets="BeforeBuild">
+    <Exec Command="npm install --no-audit --no-fund" WorkingDirectory="$(MSBuildProjectDirectory)" ContinueOnError="true" />
+    <Exec Command="npm run bundle" WorkingDirectory="$(MSBuildProjectDirectory)" ContinueOnError="true" />
+  </Target>
+</Project>
