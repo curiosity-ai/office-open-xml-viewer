@@ -1,7 +1,7 @@
 using System;
-using H5;
+using Transpose;
 using Tesserae;
-using static H5.Core.dom;
+using static Transpose.Core.dom;
 using static Tesserae.UI;
 
 namespace Tesserae.Ooxml.Docx
@@ -11,12 +11,12 @@ namespace Tesserae.Ooxml.Docx
     /// DOCX viewer — a <b>pure-JavaScript (no React/Vue)</b> Word-document viewer that renders to an
     /// HTML <c>&lt;canvas&gt;</c> using a Rust/WebAssembly parser. The viewer engine and its parser (run in
     /// an inlined Web Worker) are bundled with this package as a browser-global script
-    /// (<c>window.ooxmldocx</c>) and embedded via <c>h5.json</c>; the Rust parser ships as a sibling
+    /// (<c>window.ooxmldocx</c>) and embedded via <c>tps.json</c>; the Rust parser ships as a sibling
     /// <c>.wasm</c> asset fetched at load time (see <see cref="WithWasmUrl(string)"/>).
     ///
     /// The viewer instance is created lazily once the component is mounted into the DOM.
     /// </summary>
-    [H5.Name("ooxml.DocxViewer")]
+    [Transpose.Name("ooxml.DocxViewer")]
     public class DocxViewer : IComponent
     {
         // The canvas the viewer renders into; the JS viewer reparents it into its own wrapper.

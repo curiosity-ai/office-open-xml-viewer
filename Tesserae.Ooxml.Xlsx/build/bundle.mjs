@@ -1,6 +1,6 @@
 /*
  * Bundles the framework-agnostic @silurus/ooxml XLSX viewer (Rust/WASM parser +
- * Canvas renderer) into a browser-global JavaScript file that the H5/Tesserae
+ * Canvas renderer) into a browser-global JavaScript file that the Transpose/Tesserae
  * Tesserae.Ooxml.Xlsx wrapper embeds as a resource.
  *
  *   assets/js/ooxml-xlsx.js       the XlsxViewer + XlsxWorkbook engine

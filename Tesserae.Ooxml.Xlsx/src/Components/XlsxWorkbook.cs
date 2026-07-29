@@ -1,7 +1,7 @@
 using System;
 using System.Threading.Tasks;
-using H5;
-using static H5.Core.dom;
+using Transpose;
+using static Transpose.Core.dom;
 
 namespace Tesserae.Ooxml.Xlsx
 {
@@ -10,7 +10,7 @@ namespace Tesserae.Ooxml.Xlsx
     /// inspect its sheets programmatically, so you can compose your own UI (sheet pickers, custom
     /// grids, master-detail panes) instead of using the full <see cref="XlsxViewer"/> component.
     /// </summary>
-    [H5.Name("ooxml.XlsxWorkbook")]
+    [Transpose.Name("ooxml.XlsxWorkbook")]
     public sealed class XlsxWorkbook
     {
         // The live JS `XlsxWorkbook` engine instance.

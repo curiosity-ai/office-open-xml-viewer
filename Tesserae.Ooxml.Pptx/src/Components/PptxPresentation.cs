@@ -1,7 +1,7 @@
 using System;
 using System.Threading.Tasks;
-using H5;
-using static H5.Core.dom;
+using Transpose;
+using static Transpose.Core.dom;
 
 namespace Tesserae.Ooxml.Pptx
 {
@@ -10,7 +10,7 @@ namespace Tesserae.Ooxml.Pptx
     /// render its slides into any caller-supplied <c>&lt;canvas&gt;</c>, so you can compose your own UI
     /// (thumbnail grids, scroll views, master-detail panes) instead of using <see cref="PptxViewer"/>.
     /// </summary>
-    [H5.Name("ooxml.PptxPresentation")]
+    [Transpose.Name("ooxml.PptxPresentation")]
     public sealed class PptxPresentation
     {
         // The live JS `PptxPresentation` engine instance.

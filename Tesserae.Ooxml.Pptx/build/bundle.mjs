@@ -1,6 +1,6 @@
 /*
  * Bundles the framework-agnostic @silurus/ooxml PPTX viewer (Rust/WASM parser +
- * Canvas renderer) into a browser-global JavaScript file that the H5/Tesserae
+ * Canvas renderer) into a browser-global JavaScript file that the Transpose/Tesserae
  * Tesserae.Ooxml.Pptx wrapper embeds as a resource.
  *
  *   assets/js/ooxml-pptx.js       the PptxViewer + PptxPresentation engine

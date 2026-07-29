@@ -4,25 +4,25 @@
         {
             "name": "Tesserae.Ooxml.Pptx.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Pptx.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Pptx.js"
             ]
         },
         {
             "name": "Tesserae.Ooxml.Pptx.meta.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Pptx.meta.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Pptx.meta.js"
             ]
         },
         {
             "name": "Tesserae.Ooxml.Pptx.min.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Pptx.min.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Pptx.min.js"
             ]
         },
         {
             "name": "Tesserae.Ooxml.Pptx.meta.min.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Pptx.meta.min.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Pptx.meta.min.js"
             ]
         },
         {
@@ -47,7 +47,6 @@
             "output": "assets/wasm"
         }
     ],
-    "cleanOutputFolderBeforeBuildPattern": "*.*",
     "loader": {
         "type": "Global"
     },

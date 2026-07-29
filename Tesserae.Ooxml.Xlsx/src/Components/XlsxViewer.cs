@@ -1,7 +1,7 @@
 using System;
-using H5;
+using Transpose;
 using Tesserae;
-using static H5.Core.dom;
+using static Transpose.Core.dom;
 using static Tesserae.UI;
 
 namespace Tesserae.Ooxml.Xlsx
@@ -11,7 +11,7 @@ namespace Tesserae.Ooxml.Xlsx
     /// XLSX viewer — a <b>pure-JavaScript (no React/Vue)</b> Excel-spreadsheet viewer that renders to an
     /// HTML <c>&lt;canvas&gt;</c> using a Rust/WebAssembly parser. The viewer engine and its parser (run in
     /// an inlined Web Worker) are bundled with this package as a browser-global script
-    /// (<c>window.ooxmlxlsx</c>) and embedded via <c>h5.json</c>; the Rust parser ships as a sibling
+    /// (<c>window.ooxmlxlsx</c>) and embedded via <c>tps.json</c>; the Rust parser ships as a sibling
     /// <c>.wasm</c> asset fetched at load time (see <see cref="WithWasmUrl(string)"/>).
     ///
     /// Unlike a page-based document viewer, the XLSX viewer is <b>container-based</b>: it is handed the
@@ -20,7 +20,7 @@ namespace Tesserae.Ooxml.Xlsx
     ///
     /// The viewer instance is created lazily once the component is mounted into the DOM.
     /// </summary>
-    [H5.Name("ooxml.XlsxViewer")]
+    [Transpose.Name("ooxml.XlsxViewer")]
     public class XlsxViewer : IComponent
     {
         // The host element handed to the JS viewer; the viewer builds its own canvas + tab bar

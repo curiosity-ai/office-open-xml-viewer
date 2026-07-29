@@ -1,7 +1,7 @@
 using System;
 using System.Threading.Tasks;
-using H5;
-using static H5.Core.dom;
+using Transpose;
+using static Transpose.Core.dom;
 
 namespace Tesserae.Ooxml.Docx
 {
@@ -10,7 +10,7 @@ namespace Tesserae.Ooxml.Docx
     /// render its pages into any caller-supplied <c>&lt;canvas&gt;</c>, so you can compose your own UI
     /// (thumbnail grids, scroll views, master-detail panes) instead of using <see cref="DocxViewer"/>.
     /// </summary>
-    [H5.Name("ooxml.DocxDocument")]
+    [Transpose.Name("ooxml.DocxDocument")]
     public sealed class DocxDocument
     {
         // The live JS `DocxDocument` engine instance.

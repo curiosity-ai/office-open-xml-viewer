@@ -1,6 +1,6 @@
 /*
  * Bundles the framework-agnostic @silurus/ooxml DOCX viewer (Rust/WASM parser +
- * Canvas renderer) into a browser-global JavaScript file that the H5/Tesserae
+ * Canvas renderer) into a browser-global JavaScript file that the Transpose/Tesserae
  * Tesserae.Ooxml.Docx wrapper embeds as a resource.
  *
  *   assets/js/ooxml-docx.js       the DocxViewer + DocxDocument engine

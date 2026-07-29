@@ -1,6 +1,6 @@
 # Tesserae.Ooxml.Xlsx
 
-A [Tesserae](https://github.com/curiosity-ai/tesserae) (H5 C#-to-JavaScript) wrapper around the
+A [Tesserae](https://github.com/curiosity-ai/tesserae) (Transpose C#-to-JavaScript) wrapper around the
 [`@silurus/ooxml`](https://github.com/curiosity-ai/office-open-xml-viewer) **XLSX viewer** — a
 **pure-JavaScript (no React/Vue)** Excel-spreadsheet viewer that renders to an HTML `<canvas>` using a
 Rust/WebAssembly parser. It exposes a visual Tesserae component (`XlsxViewer`) and a headless
@@ -27,15 +27,15 @@ viewer.FitWidth();
 ```
 
 The parser runs in an inlined Web Worker (bundled into the JS — no separate worker file), and the
-Rust parser ships as a single `.wasm` asset embedded via `h5.json` and fetched at load time. The
+Rust parser ships as a single `.wasm` asset embedded via `tps.json` and fetched at load time. The
 wrapper points the viewer at it with the `wasmUrl` option (default `assets/wasm/xlsx_parser_bg.wasm`,
 resolved against the document URL); override with `.WithWasmUrl(...)` if you serve it elsewhere.
 
 ## How it's built
 
 Three layers: **(1)** the Rust parser → WASM, **(2)** the `@silurus/ooxml` TypeScript viewer →
-a browser-global JS bundle, **(3)** this C# wrapper that embeds both via `h5.json` and drives them
-through H5 `Script.Write`.
+a browser-global JS bundle, **(3)** this C# wrapper that embeds both via `tps.json` and drives them
+through Transpose `Script.Write`.
 
 ```bash
 # From the repo root — build the Rust parsers to WASM, then the Vite library bundle
@@ -53,7 +53,7 @@ npm run bundle        # build/bundle.mjs -> assets/js/ooxml-xlsx.js (+ .min.js) 
 dotnet build Tesserae.Ooxml.Xlsx
 ```
 
-The committed `assets/js/*.js` and `assets/wasm/*.wasm` are what `h5.json` embeds, so **the dotnet
+The committed `assets/js/*.js` and `assets/wasm/*.wasm` are what `tps.json` embeds, so **the dotnet
 build works from the committed assets even without Node or the Rust toolchain**. The csproj's
 `BundleOoxmlXlsxJs` target regenerates them when Node and the repo `dist/` are available
 (no-op-safe otherwise).

@@ -2,52 +2,51 @@
     "outputFormatting": "Both",
     "resources": [
         {
-            "name": "Tesserae.Ooxml.Xlsx.js",
+            "name": "Tesserae.Ooxml.Docx.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Docx.js"
             ]
         },
         {
-            "name": "Tesserae.Ooxml.Xlsx.meta.js",
+            "name": "Tesserae.Ooxml.Docx.meta.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.meta.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Docx.meta.js"
             ]
         },
         {
-            "name": "Tesserae.Ooxml.Xlsx.min.js",
+            "name": "Tesserae.Ooxml.Docx.min.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.min.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Docx.min.js"
             ]
         },
         {
-            "name": "Tesserae.Ooxml.Xlsx.meta.min.js",
+            "name": "Tesserae.Ooxml.Docx.meta.min.js",
             "files": [
-                "$(OutDir)h5/Tesserae.Ooxml.Xlsx.meta.min.js"
+                "$(OutDir)tps/Tesserae.Ooxml.Docx.meta.min.js"
             ]
         },
         {
-            "name": "ooxml-xlsx.js",
+            "name": "ooxml-docx.js",
             "files": [
-                "assets/js/ooxml-xlsx.js"
+                "assets/js/ooxml-docx.js"
             ],
             "output": "assets/js"
         },
         {
-            "name": "ooxml-xlsx.min.js",
+            "name": "ooxml-docx.min.js",
             "files": [
-                "assets/js/ooxml-xlsx.min.js"
+                "assets/js/ooxml-docx.min.js"
             ],
             "output": "assets/js"
         },
         {
-            "name": "ooxml-xlsx-wasm",
+            "name": "ooxml-docx-wasm",
             "files": [
-                "assets/wasm/xlsx_parser_bg.wasm"
+                "assets/wasm/docx_parser_bg.wasm"
             ],
             "output": "assets/wasm"
         }
     ],
-    "cleanOutputFolderBeforeBuildPattern": "*.*",
     "loader": {
         "type": "Global"
     },
