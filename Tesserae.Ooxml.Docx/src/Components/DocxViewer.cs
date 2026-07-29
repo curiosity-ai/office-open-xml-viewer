@@ -46,7 +46,7 @@ namespace Tesserae.Ooxml.Docx
             _canvas = new HTMLCanvasElement();
             _canvas.style.display = "block";
 
-            _host = Div(_("tss-ooxml-docx-host"));
+            _host = Div(Att("tss-ooxml-docx-host"));
             _host.style.flexGrow = "1";
             _host.style.minHeight = "0";
             _host.style.width = "100%";
@@ -183,7 +183,7 @@ namespace Tesserae.Ooxml.Docx
             }
             catch (Exception e)
             {
-                Console.WriteLine("Failed to initialize DocxViewer: " + e.Message);
+                System.Console.WriteLine("Failed to initialize DocxViewer: " + e.Message);
             }
         }
 

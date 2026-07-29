@@ -47,7 +47,7 @@ namespace Tesserae.Ooxml.Pptx
             _canvas = new HTMLCanvasElement();
             _canvas.style.display = "block";
 
-            _host = Div(_("tss-ooxml-pptx-host"));
+            _host = Div(Att("tss-ooxml-pptx-host"));
             _host.style.flexGrow = "1";
             _host.style.minHeight = "0";
             _host.style.width = "100%";
@@ -196,7 +196,7 @@ namespace Tesserae.Ooxml.Pptx
             }
             catch (Exception e)
             {
-                Console.WriteLine("Failed to initialize PptxViewer: " + e.Message);
+                System.Console.WriteLine("Failed to initialize PptxViewer: " + e.Message);
             }
         }
 

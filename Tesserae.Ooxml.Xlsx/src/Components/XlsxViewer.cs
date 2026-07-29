@@ -54,7 +54,7 @@ namespace Tesserae.Ooxml.Xlsx
             // bar, and scrollbars inside it. Give it a real size and relative positioning so the
             // viewer can lay out and absolutely position its chrome. Do NOT set overflow:auto —
             // the viewer manages its own scrolling.
-            _host = Div(_("tss-ooxml-xlsx-host"));
+            _host = Div(Att("tss-ooxml-xlsx-host"));
             _host.style.width = "100%";
             _host.style.height = "100%";
             _host.style.position = "relative";
@@ -226,7 +226,7 @@ namespace Tesserae.Ooxml.Xlsx
             }
             catch (Exception e)
             {
-                Console.WriteLine("Failed to initialize XlsxViewer: " + e.Message);
+                System.Console.WriteLine("Failed to initialize XlsxViewer: " + e.Message);
             }
         }
 
