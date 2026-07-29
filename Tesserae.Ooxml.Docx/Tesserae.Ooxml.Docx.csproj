@@ -1,0 +1,49 @@
+<Project Sdk="Transpose.Build.Target/26.7.3049">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>Tesserae.Ooxml.Docx</AssemblyName>
+    <RootNamespace>Tesserae.Ooxml.Docx</RootNamespace>
+    <LangVersion>7.2</LangVersion>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <DebugType>None</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <SkipResourcesExtraction>true</SkipResourcesExtraction>
+    <MinifyLocalVariables>true</MinifyLocalVariables>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Transpose.BCL" Version="26.7.3120" />
+    <PackageReference Include="Transpose.Core" Version="26.7.3122" />
+    <PackageReference Include="Tesserae" Version="2026.7.68704" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <Copyright>(c) Copyright 2026 Curiosity GmbH - all right reserved</Copyright>
+    <Company>Curiosity GmbH</Company>
+    <Authors>Curiosity GmbH</Authors>
+    <PackageProjectUrl>https://github.com/curiosity-ai/office-open-xml-viewer</PackageProjectUrl>
+    <PackageId>Tesserae.Ooxml.Docx</PackageId>
+    <Description>Tesserae.Ooxml.Docx is a Tesserae (Transpose C# to JavaScript) wrapper around the @silurus/ooxml DOCX viewer — a pure-JavaScript (no React/Vue) Word-document viewer that renders to an HTML Canvas via a Rust/WebAssembly parser. Includes a visual viewer component and a headless document API.</Description>
+    <PackageTags>transpose, HTML, UI, components, docx, word, viewer, canvas, wasm, tesserae</PackageTags>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <!--
+    Re-bundle the @silurus/ooxml DOCX viewer into the browser-global JS + wasm files that
+    tps.json embeds as resources. This runs before the Transpose build so the embedded assets match
+    the current viewer sources. It is no-op-safe: if node/npm (or the repo `dist/` produced by
+    `pnpm build:wasm && pnpm build`) is unavailable, the previously generated (and committed)
+    files under assets/ are used instead. See README.md for the full build chain.
+  -->
+  <Target Name="BundleOoxmlDocxJs" BeforeTargets="BeforeBuild">
+    <Exec Command="npm install --no-audit --no-fund" WorkingDirectory="$(MSBuildProjectDirectory)" ContinueOnError="true" />
+    <Exec Command="npm run bundle" WorkingDirectory="$(MSBuildProjectDirectory)" ContinueOnError="true" />
+  </Target>
+</Project>
