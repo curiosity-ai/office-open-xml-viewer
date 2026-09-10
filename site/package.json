@@ -19,7 +19,7 @@
     "@silurus/ooxml-xlsx": "workspace:*"
   },
   "devDependencies": {
-    "astro": "^5.14.1",
+    "astro": "^7.2.8",
     "vite-plugin-top-level-await": "^1.6.0",
     "vite-plugin-wasm": "^3.6.0"
   }
